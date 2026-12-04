@@ -1,0 +1,35 @@
+---
+description: Default LaTeX CV styling — solid bullets, flush title/bullets, fill 2 pages
+globs: applied_jobs/**/*CV.tex,cv/**/*.tex,skills/job-application-assistant/05-cv-templates.md
+alwaysApply: true
+---
+
+# Default CV styling (Google TSC III template)
+
+From Nov 2026 onwards, every new/updated LaTeX CV in this workspace uses the banking style locked in on the Google Technical Solutions Consultant III CV.
+
+## Required preamble (after banking style)
+
+```latex
+\moderncvstyle{banking}
+\input{../../cv/moderncv-banking-cventry-fix.sty}
+\input{../../cv/moderncv-banking-style-defaults.sty}
+\moderncvcolor{blue}
+\nopagenumbers{}
+```
+
+Do **not** re-inline the solid-bullet / flush-cventry macros in each CV — load the shared sty.
+
+## Layout rules
+
+1. **Solid colour bullets** — filled discs in `color1` (never hollow FontAwesome `\faCircle[regular]`).
+2. **No gap between job title and bullets** — bullets sit on the next line under the italic title; breathing room goes **between roles** (`\cventry` optional arg, default `1.15em`).
+3. **Exactly 2 pages** — and **use the full 2 pages**. Prefer adding profile-backed experience bullets, a restored earlier role, or an extra project over leaving large empty whitespace on page 2. Never invent facts to fill space; never spill to page 3.
+4. Trailing periods consistent across Experience and Projects.
+5. Certifications newest-first, one per line (see `05-cv-templates.md`).
+
+## Reference implementation
+
+`applied_jobs/20261125-Google-TechnicalSolutionsConsultantIII/Andrew_Pham_CV.tex`
+
+Canonical write-up: `skills/job-application-assistant/05-cv-templates.md` → “Default CV styling”.

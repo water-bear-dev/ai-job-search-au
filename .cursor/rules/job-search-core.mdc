@@ -12,3 +12,5 @@ This repo is a job application workspace. For job postings, applications, CV/cov
 3. For multi-step commands, follow `workflows/` or invoke `/setup`, `/apply`, `/applyCVonly`, `/scrape`, `/expand`, `/reset`
 
 Always evaluate job fit before drafting applications. Never fabricate skills or experience.
+
+CV LaTeX styling defaults (solid bullets, flush title/bullets, fill 2 pages): follow `.cursor/rules/cv-styling.mdc` and `skills/job-application-assistant/05-cv-templates.md` (“Default CV styling”). Shared macros: `cv/moderncv-banking-style-defaults.sty`.
